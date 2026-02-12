@@ -24,10 +24,14 @@ export default function Header() {
       <nav className="container mx-auto px-4 py-4 flex items-center justify-between">
         {/* Logo */}
         <Link href="#" className="flex items-center gap-2 animate-fade-in">
-          <div className="w-10 h-10 bg-accent rounded-lg flex items-center justify-center font-bold text-primary">
-            NQCA
+          <div className="bg-green-600 rounded-full flex justify-center items-center w-11 h-11 pl-1 pt-1">
+            <img src="/logo.png" alt="Logo" className="w-full h-full object-cover rounded-full" />
+
           </div>
-          <span className="font-bold text-lg hidden sm:inline">NQCA</span>
+          <div className="flex flex-col -space-y-2">
+            <span className="font-bold text-lg inline">Naveed Qureshi</span>
+            <span className="font-bold text-lg inline">Cricket Academy</span>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}
